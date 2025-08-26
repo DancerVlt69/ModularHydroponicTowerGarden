@@ -3,7 +3,7 @@ A modular 3D-printable hydroponic tower garden with Arduino compatible water pum
 
 [Get one or two on Tindie!](https://www.tindie.com/products/19512/)
 
-**3DPrint** ~~folder contains the STL-files to print tower parts.~~ [STL-files are hosted on Thingiverse](https://www.thingiverse.com/thing:3405964)
+**3DPrint** folder contains the STEP-files to print tower parts.
 
 **Arduino** folder contains the source code and compiled binaries for the water pump controller written in Arduino IDE 1.8.12.
 
@@ -124,16 +124,16 @@ Temperature sensor(s) : external and internal
 
 ## Pictures
 
-![MHTG empty](https://thingiverse-production-new.s3.amazonaws.com/assets/93/72/7a/2c/28/IMG_20190417_153821_02.jpg)
+![MHTG empty](https://github.com/Shedatheds/ModularHydroponicTowerGarden/blob/master/images/1.jpg)
 
-![MHTG seedlings](https://thingiverse-production-new.s3.amazonaws.com/assets/ca/d1/2b/71/79/IMG_20190503_190128_02.jpg)
+![MHTG seedlings](https://github.com/Shedatheds/ModularHydroponicTowerGarden/blob/master/images/2.jpg)
 
-![MHTG halfway through](https://thingiverse-production-new.s3.amazonaws.com/assets/ac/ff/6e/5a/bc/IMG_20190516_110757.jpg)
+![MHTG halfway through](https://github.com/Shedatheds/ModularHydroponicTowerGarden/blob/master/images/3.jpg)
 
-![MHTG CAD drawing](https://thingiverse-production-new.s3.amazonaws.com/assets/13/7a/7d/81/b4/MHTG_V113_03.png)
+![MHTG CAD drawing](https://github.com/Shedatheds/ModularHydroponicTowerGarden/blob/master/images/4.png)
 
-![MHTG planting module](https://thingiverse-production-new.s3.amazonaws.com/assets/95/2c/2f/54/be/IMG_20190401_095039_02.jpg)
+![MHTG planting module](https://github.com/Shedatheds/ModularHydroponicTowerGarden/blob/master/images/5.jpg)
 
-![V1.02 water pump controller](https://cdn.thingiverse.com/assets/e1/6c/c4/92/b1/IMG_20200112_160445_02.jpg)
+![V1.02 water pump controller](https://github.com/Shedatheds/ModularHydroponicTowerGarden/blob/master/images/6.jpg)
 
-![MHTG GUI 01](https://cdn.thingiverse.com/assets/28/b2/d1/ac/16/MHTG_GUI_01.png)
+![MHTG GUI 01](https://github.com/Shedatheds/ModularHydroponicTowerGarden/blob/master/images/7.png)
